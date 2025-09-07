@@ -39,3 +39,37 @@ It includes **Admin**, **Client (Brand)**, and **Promoter (Influencer)** flows w
 
 ## 🗂 Project Structure
 
+promonet-backend/
+├── controllers/
+│ ├── adminController.js
+│ └── promoterController.js
+├── models/
+│ ├── Promoter.js
+│ └── User.js # (optional for auth)
+├── routes/
+│ ├── adminRoutes.js
+│ └── promoterRoutes.js
+├── data/
+│ └── influencers.json # sample data (10 influencers)
+├── seed.js # seed script to load sample data
+├── server.js
+├── .env
+└── package.json
+
+promonet-frontend/
+├── index.html # Influencer directory + add form
+├── style.css
+└── app.js
+
+
+> You can rename folders to `backend/` and `frontend/` if you prefer—just update paths accordingly.
+
+---
+
+## 🚀 Getting Started (Backend)
+
+### 1) Clone & install
+```bash
+git clone https://github.com/VivekMane57/brandpromotion.git
+cd brandpromotion/promonet-backend
+npm install
